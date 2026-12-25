@@ -1,5 +1,3 @@
-import os
-import random
 import flet as ft
 
 def main(page: ft.Page):
@@ -49,7 +47,7 @@ def main(page: ft.Page):
                     "Assistir Agora 🍿", 
                     bgcolor="#E50914", 
                     color="white",
-                    on_click=lambda e, url=v["url"]: page.open(url)
+                    action=ft.OpenUrl(v["url"])
                 )
             ]),
             bgcolor="#1F1F1F",
